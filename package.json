@@ -1,0 +1,7 @@
+{
+  "name": "be-hoc-tieng-anh",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Web app học tiếng Anh cho bé, lưu tiến độ cho BIG BEAR và APPLE",
+  "engines": { "node": ">=18" }
+}
