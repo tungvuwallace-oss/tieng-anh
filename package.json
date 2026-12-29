@@ -3,6 +3,5 @@
   "private": true,
   "version": "2.0.0",
   "description": "App học tiếng Anh cho bé (PWA): Lý thuyết + Luyện tập bằng bút cảm ứng, dùng không cần mạng",
-  "scripts": { "build": "python3 build.py" },
-  "engines": { "node": ">=18" }
+  "engines": { "node": "22.x" }
 }
